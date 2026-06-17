@@ -427,8 +427,9 @@ h1, h2, h3, h4, h5, h6 {
 .hero-left {
   width: 55%;
   display: flex;
-  align-items: center;
-  padding-left: 8%;
+  flex-direction: column;
+  justify-content: center;
+  padding: 120px 0 80px 8%;
   position: relative;
   z-index: 2;
 }
@@ -497,9 +498,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-cta {
-  display: inline-flex;
-  gap: 40px;
+  display: flex;
   align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
 }
 
 .hero-btn {
@@ -632,11 +634,9 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Hero Counter */
 .hero-counter {
-  position: absolute;
-  bottom: 80px;
-  left: 8%;
   display: flex;
   gap: 48px;
+  margin-top: 64px;
   z-index: 2;
 }
 
